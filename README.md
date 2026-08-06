@@ -1,24 +1,24 @@
-# ⚡ Task Widget Omarchy
+# Task Widget Omarchy
 
 Widget de tareas minimalista, elegante y ligero construido de forma nativa para **Hyprland** y la experiencia **Omarchy Linux**. Inspirado en el estándar estético de **Antigravity Habit Tracker**, ofrece una gestión eficiente de pendientes directamente en el escritorio con integración transparente de Wayland.
 
 ---
 
-## 🌟 Características Principales
+##  Características Principales
 
-- **🎨 Diseño Minimalista & Antigravity Standard:** Interfaz limpia con glassmorphism moderno, tipografía refinada y soporte para temas **Oscuro (Dark)** y **Claro (Light)**.
-- **🖥️ Integración Nativa Wayland (GTK4 Layer Shell):** Funciona directamente como capa del entorno de escritorio Hyprland sin bordes de ventana molestos ni consumo innecesario de recursos.
-- **🔄 Control Único de Instancia (Toggle Single-Instance):** Asigna un atajo de teclado en Hyprland para mostrar u ocultar el widget al instante.
-- **📌 Modo Fondo / Siempre Visible:** Alterna fácilmente entre renderizarse fijado en la capa de fondo (`bottom`) o flotar por encima de otras ventanas (`top`).
-- **🏷️ Gestión de Categorías:** Organiza tus actividades en categorías prediseñadas (*General, Trabajo, Personal, Estudio, Urgente*) o crea tus propias etiquetas personalizadas.
-- **🔴 Nivel de Prioridad:** Indicadores visuales de prioridad (*Alta, Media, Normal*) mediante badges de color discreto.
-- **📅 Selector de Fechas Límite & Calendario Popover:** Asigna fechas de vencimiento con cálculo automático de días (*Hoy, Mañana, Vencida, En X días*).
-- **📊 Barra de Progreso Dinámica:** Visualiza instantáneamente la tasa de finalización de tus objetivos del día.
-- **📐 Redimensionamiento Interactivo:** Ajusta el ancho y alto del widget en tiempo real desde el menú flotante o mediante presets rápidos.
+- **Diseño Minimalista & Antigravity Standard:** Interfaz limpia con glassmorphism moderno, tipografía refinada y soporte para temas **Oscuro (Dark)** y **Claro (Light)**.
+- ** Integración Nativa Wayland (GTK4 Layer Shell):** Funciona directamente como capa del entorno de escritorio Hyprland sin bordes de ventana molestos ni consumo innecesario de recursos.
+- **Control Único de Instancia (Toggle Single-Instance):** Asigna un atajo de teclado en Hyprland para mostrar u ocultar el widget al instante.
+- ** Modo Fondo / Siempre Visible:** Alterna fácilmente entre renderizarse fijado en la capa de fondo (`bottom`) o flotar por encima de otras ventanas (`top`).
+- ** Gestión de Categorías:** Organiza tus actividades en categorías prediseñadas (*General, Trabajo, Personal, Estudio, Urgente*) o crea tus propias etiquetas personalizadas.
+- ** Nivel de Prioridad:** Indicadores visuales de prioridad (*Alta, Media, Normal*) mediante badges de color discreto.
+- ** Selector de Fechas Límite & Calendario Popover:** Asigna fechas de vencimiento con cálculo automático de días (*Hoy, Mañana, Vencida, En X días*).
+- **Barra de Progreso Dinámica:** Visualiza instantáneamente la tasa de finalización de tus objetivos del día.
+- ** Redimensionamiento Interactivo:** Ajusta el ancho y alto del widget en tiempo real desde el menú flotante o mediante presets rápidos.
 
 ---
 
-## 🛠️ Requisitos del Sistema
+##  Requisitos del Sistema
 
 - **Distribución:** Arch Linux / Omarchy Linux (o cualquier sistema Linux con Wayland + Hyprland).
 - **Dependencias del Sistema:**
@@ -82,7 +82,7 @@ Task-Widget-Omarchy/
 
 ---
 
-## ⚙️ Personalización (`settings.json`)
+##  Personalización (`settings.json`)
 
 El archivo `~/.config/todo-widget/settings.json` almacena las preferencias del usuario:
 
