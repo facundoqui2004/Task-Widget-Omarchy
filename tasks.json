@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e839e99c-5d11-4fa3-9f17-d2d79d6824a1",
+    "text": "Bienvenido a tu widget de tareas minimalista para Omarchy",
+    "completed": false,
+    "priority": "Normal",
+    "category": "General",
+    "due_date": null,
+    "created_at": "12:00"
+  },
+  {
+    "id": "7fa1284b-014c-4a52-b13c-0e78df79e19d",
+    "text": "Organiza tus pendientes por categoría, prioridad y fechas límite",
+    "completed": false,
+    "priority": "Media",
+    "category": "Trabajo",
+    "due_date": null,
+    "created_at": "12:05"
+  }
+]

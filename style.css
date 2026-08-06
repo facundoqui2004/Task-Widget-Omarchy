@@ -1,0 +1,717 @@
+window {
+    font-family: 'Inter', 'SF Pro Display', 'Roboto', 'Noto Sans', sans-serif;
+    border-radius: 16px;
+}
+
+window.dark-theme {
+    background-color: rgba(9, 9, 11, 0.92);
+    border: 1px solid rgba(39, 39, 42, 0.8);
+    color: #f4f4f5;
+}
+
+window.dark-theme label {
+    color: #f4f4f5;
+}
+
+window.dark-theme .header-title {
+    color: #ffffff;
+}
+
+window.dark-theme .header-subtitle {
+    color: #a1a1aa;
+}
+
+window.dark-theme .icon-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e4e4e7;
+}
+
+window.dark-theme .icon-btn label {
+    color: #e4e4e7;
+}
+
+window.dark-theme .icon-btn:hover {
+    background: rgba(63, 63, 70, 0.6);
+    border-color: rgba(161, 161, 170, 0.4);
+    color: #ffffff;
+}
+
+window.dark-theme .icon-btn:hover label {
+    color: #ffffff;
+}
+
+window.dark-theme .task-entry {
+    background: rgba(18, 18, 21, 0.85);
+    border: 1px solid #27272a;
+    color: #ffffff;
+}
+
+window.dark-theme .task-entry:focus {
+    border-color: #52525b;
+}
+
+window.dark-theme .filter-btn {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid transparent;
+    color: #a1a1aa;
+}
+
+window.dark-theme .filter-btn label {
+    color: #a1a1aa;
+}
+
+window.dark-theme .filter-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+window.dark-theme .filter-btn:hover label {
+    color: #ffffff;
+}
+
+window.dark-theme .filter-btn.active {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+}
+
+window.dark-theme .filter-btn.active label {
+    color: #ffffff;
+}
+
+window.dark-theme .task-row {
+    background: #121215;
+    border: 1px solid #27272a;
+}
+
+window.dark-theme .task-row:hover {
+    background: #18181b;
+    border-color: #3f3f46;
+}
+
+window.dark-theme .task-row.completed {
+    opacity: 0.45;
+    background: rgba(9, 9, 11, 0.6);
+}
+
+window.dark-theme .task-text {
+    color: #f4f4f5;
+}
+
+window.dark-theme .task-text.completed {
+    color: #71717a;
+}
+
+window.dark-theme popover contents {
+    background: #121215;
+    border: 1px solid #3f3f46;
+    color: #f4f4f5;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+window.dark-theme popover label {
+    color: #f4f4f5;
+}
+
+window.dark-theme dropdown {
+    background: #121215;
+    border: 1px solid #27272a;
+    color: #f4f4f5;
+}
+
+window.dark-theme dropdown button {
+    background: #121215;
+    border: 1px solid #27272a;
+    color: #f4f4f5;
+}
+
+window.dark-theme dropdown button label {
+    color: #f4f4f5;
+}
+
+window.light-theme {
+    background-color: rgba(248, 249, 250, 0.95);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    color: #0f172a;
+}
+
+window.light-theme,
+window.light-theme label,
+window.light-theme button,
+window.light-theme button label {
+    color: #0f172a;
+}
+
+window.light-theme .header-title {
+    color: #0f172a;
+}
+
+window.light-theme .header-subtitle {
+    color: #64748b;
+}
+
+window.light-theme .icon-btn {
+    background: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #334155;
+}
+
+window.light-theme .icon-btn label {
+    color: #334155;
+}
+
+window.light-theme .icon-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #0f172a;
+}
+
+window.light-theme .icon-btn:hover label {
+    color: #0f172a;
+}
+
+window.light-theme .task-entry {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+}
+
+window.light-theme .task-entry placeholder {
+    color: #94a3b8;
+}
+
+window.light-theme .task-entry:focus {
+    border-color: #64748b;
+    background: #ffffff;
+}
+
+window.light-theme .filter-btn {
+    background: rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: #64748b;
+}
+
+window.light-theme .filter-btn label {
+    color: #64748b;
+}
+
+window.light-theme .filter-btn:hover {
+    background: rgba(0, 0, 0, 0.08);
+    color: #0f172a;
+}
+
+window.light-theme .filter-btn:hover label {
+    color: #0f172a;
+}
+
+window.light-theme .filter-btn.active {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+}
+
+window.light-theme .filter-btn.active label {
+    color: #ffffff;
+}
+
+window.light-theme .task-row {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+}
+
+window.light-theme .task-row:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+window.light-theme .task-row.completed {
+    opacity: 0.6;
+    background: #f1f5f9;
+}
+
+window.light-theme .task-text {
+    color: #0f172a;
+}
+
+window.light-theme .task-text.completed {
+    color: #94a3b8;
+}
+
+popover,
+dropdown popover {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+window.light-theme popover contents,
+window.light-theme dropdown popover contents {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+}
+
+window.light-theme popover label,
+window.light-theme popover .popover-title {
+    color: #0f172a;
+}
+
+window.light-theme dropdown {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    border-radius: 8px;
+}
+
+window.light-theme dropdown button {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+}
+
+window.light-theme dropdown button label {
+    color: #0f172a;
+}
+
+window.light-theme dropdown arrow {
+    color: #64748b;
+}
+
+window.light-theme dropdown popover listview,
+window.light-theme dropdown popover listview row,
+window.light-theme dropdown popover cell,
+window.light-theme dropdown popover label {
+    background-color: transparent;
+    color: #0f172a;
+}
+
+window.light-theme dropdown popover listview row:hover,
+window.light-theme dropdown popover listview row:selected {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    border-radius: 6px;
+}
+
+window.light-theme dropdown popover listview row:hover label,
+window.light-theme dropdown popover listview row:selected label {
+    color: #0f172a;
+}
+
+window.light-theme .category-badge.cat-general {
+    background: rgba(100, 116, 139, 0.12);
+    border: 1px solid rgba(100, 116, 139, 0.25);
+    color: #475569;
+}
+
+window.light-theme .category-badge.cat-trabajo {
+    background: rgba(37, 99, 235, 0.1);
+    border: 1px solid rgba(37, 99, 235, 0.25);
+    color: #1d4ed8;
+}
+
+window.light-theme .category-badge.cat-personal {
+    background: rgba(22, 163, 74, 0.1);
+    border: 1px solid rgba(22, 163, 74, 0.25);
+    color: #15803d;
+}
+
+window.light-theme .category-badge.cat-estudio {
+    background: rgba(147, 51, 234, 0.1);
+    border: 1px solid rgba(147, 51, 234, 0.25);
+    color: #7e22ce;
+}
+
+window.light-theme .category-badge.cat-urgente {
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.25);
+    color: #b91c1c;
+}
+
+window.light-theme .category-badge.cat-custom {
+    background: rgba(217, 119, 6, 0.1);
+    border: 1px solid rgba(217, 119, 6, 0.25);
+    color: #b45309;
+}
+
+window.light-theme .due-badge.overdue {
+    background: rgba(220, 38, 38, 0.12);
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    color: #b91c1c;
+}
+
+window.light-theme .due-badge.today {
+    background: rgba(217, 119, 6, 0.12);
+    border: 1px solid rgba(217, 119, 6, 0.3);
+    color: #b45309;
+}
+
+window.light-theme .due-badge.tomorrow {
+    background: rgba(147, 51, 234, 0.12);
+    border: 1px solid rgba(147, 51, 234, 0.3);
+    color: #7e22ce;
+}
+
+window.light-theme .due-badge.soon {
+    background: rgba(37, 99, 235, 0.1);
+    border: 1px solid rgba(37, 99, 235, 0.25);
+    color: #1d4ed8;
+}
+
+window.light-theme .due-badge.future {
+    background: rgba(100, 116, 139, 0.1);
+    border: 1px solid rgba(100, 116, 139, 0.2);
+    color: #64748b;
+}
+
+window.light-theme calendar {
+    background: transparent;
+    color: #0f172a;
+    border: none;
+}
+
+window.light-theme calendar grid label,
+window.light-theme calendar header label,
+window.light-theme calendar label {
+    color: #0f172a;
+}
+
+window.light-theme calendar:selected {
+    background-color: #0f172a;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+window.light-theme calendar:selected label {
+    color: #ffffff;
+}
+
+window.light-theme .quick-date-btn {
+    background: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #334155;
+}
+
+window.light-theme .quick-date-btn label {
+    color: #334155;
+}
+
+window.light-theme .quick-date-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+    color: #0f172a;
+}
+
+window.light-theme .quick-date-btn:hover label {
+    color: #0f172a;
+}
+
+.main-container {
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.header-title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.header-subtitle {
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.icon-btn {
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.add-btn {
+    background: #27272a;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 6px 14px;
+    font-size: 12px;
+}
+
+.add-btn label {
+    color: #ffffff;
+}
+
+.add-btn:hover {
+    background: #3f3f46;
+    border-color: #52525b;
+}
+
+.filter-btn {
+    border-radius: 8px;
+    font-size: 11px;
+    padding: 4px 10px;
+    font-weight: 600;
+}
+
+.task-row {
+    border-radius: 10px;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+}
+
+.task-text {
+    font-size: 13px;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+}
+
+.prio-dot {
+    font-size: 16px;
+    font-weight: 900;
+    margin-right: 2px;
+}
+
+.prio-dot.alta {
+    color: #ef4444;
+}
+
+.prio-dot.media {
+    color: #f59e0b;
+}
+
+.prio-dot.normal {
+    color: #10b981;
+}
+
+.category-badge {
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-right: 6px;
+}
+
+.category-badge.cat-general {
+    background: rgba(161, 161, 170, 0.15);
+    border: 1px solid rgba(161, 161, 170, 0.3);
+    color: #a1a1aa;
+}
+
+.category-badge.cat-trabajo {
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #60a5fa;
+}
+
+.category-badge.cat-personal {
+    background: rgba(34, 197, 94, 0.15);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    color: #4ade80;
+}
+
+.category-badge.cat-estudio {
+    background: rgba(168, 85, 247, 0.15);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    color: #c084fc;
+}
+
+.category-badge.cat-urgente {
+    background: rgba(239, 68, 68, 0.18);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    color: #f87171;
+}
+
+.category-badge.cat-custom {
+    background: rgba(245, 158, 11, 0.15);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    color: #fbbf24;
+}
+
+.due-badge {
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.due-badge.overdue {
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    color: #f87171;
+}
+
+.due-badge.today {
+    background: rgba(245, 158, 11, 0.2);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    color: #fbbf24;
+}
+
+.due-badge.tomorrow {
+    background: rgba(168, 85, 247, 0.2);
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    color: #c084fc;
+}
+
+.due-badge.soon {
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #60a5fa;
+}
+
+.due-badge.future {
+    background: rgba(161, 161, 170, 0.12);
+    border: 1px solid rgba(161, 161, 170, 0.25);
+    color: #a1a1aa;
+}
+
+.progress-bar progress {
+    background: #ffffff;
+    border-radius: 6px;
+}
+
+.progress-bar trough {
+    background-color: #27272a;
+    border-radius: 6px;
+    min-height: 4px;
+}
+
+calendar {
+    background: transparent;
+    border: none;
+}
+
+calendar:selected {
+    background-color: #27272a;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.popover-title {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.quick-date-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+    font-size: 11px;
+    padding: 4px 8px;
+}
+
+.quick-date-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.action-btn {
+    background: transparent;
+    border: none;
+    padding: 4px 6px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.action-btn.delete {
+    color: #f87171;
+}
+
+.action-btn.delete label {
+    color: #f87171;
+}
+
+.action-btn.delete:hover {
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.action-btn.edit {
+    color: #fbbf24;
+}
+
+.action-btn.edit label {
+    color: #fbbf24;
+}
+
+.action-btn.edit:hover {
+    background: rgba(245, 158, 11, 0.15);
+}
+
+.action-btn.cal {
+    color: #60a5fa;
+}
+
+.action-btn.cal label {
+    color: #60a5fa;
+}
+
+.action-btn.cal:hover {
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.action-btn.detail {
+    color: #c084fc;
+}
+
+.action-btn.detail label {
+    color: #c084fc;
+}
+
+.action-btn.detail:hover {
+    background: rgba(168, 85, 247, 0.15);
+}
+
+list, listview {
+    background: transparent;
+}
+
+scrolledwindow {
+    border: none;
+}
+
+dropdown button {
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 11px;
+}
+
+.close-btn:hover {
+    background: rgba(239, 68, 68, 0.2);
+    border-color: rgba(239, 68, 68, 0.4);
+    color: #ef4444;
+}
+
+.close-btn:hover label {
+    color: #ef4444;
+}
+
+scrollbar {
+    background-color: transparent;
+    transition: all 200ms ease;
+}
+
+scrollbar slider {
+    min-width: 6px;
+    min-height: 24px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+scrollbar slider:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+window.light-theme scrollbar slider {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+window.light-theme scrollbar slider:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}

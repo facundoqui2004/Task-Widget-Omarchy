@@ -1,0 +1,18 @@
+{
+  "position": "top-right",
+  "layer": "bottom",
+  "margin_top": 60,
+  "margin_right": 30,
+  "margin_bottom": 30,
+  "margin_left": 30,
+  "width": 420,
+  "height": 350,
+  "theme": "dark",
+  "categories": [
+    "General",
+    "Trabajo",
+    "Personal",
+    "Estudio",
+    "Urgente"
+  ]
+}

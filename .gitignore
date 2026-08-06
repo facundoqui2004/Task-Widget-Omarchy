@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+widget.pid
+.DS_Store
+.vscode/
+.idea/
